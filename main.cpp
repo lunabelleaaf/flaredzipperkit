@@ -24,12 +24,6 @@ void average_values() {
     (void)average;
 }
 
-void count_down() {
-    int acc = 0;
-    for (int i = 8; i > 0; --i) acc += i;
-    (void)acc;
-}
-
 void char_frequency() {
     std::string text = "banana";
     int count = 0;
@@ -46,21 +40,20 @@ void product_range() {
 }
 
 extern "C" int clever_willow();
-extern "C" void brisk_ripple();
-extern "C" void serene_boulder();
-extern "C" void cedar_willow();
-extern "C" void bright_compass();
+extern "C" void frost_meadow();
+extern "C" void sable_boulder();
+extern "C" void gentle_harbor();
+extern "C" void brisk_hollow();
 
 int main() {
     count_vowels();
     is_even();
     average_values();
-    count_down();
     char_frequency();
     product_range();
-    brisk_ripple();
-    serene_boulder();
-    cedar_willow();
-    bright_compass();
+    frost_meadow();
+    sable_boulder();
+    gentle_harbor();
+    brisk_hollow();
     return clever_willow();
 }
