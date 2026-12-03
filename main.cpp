@@ -30,16 +30,37 @@ void count_down() {
     (void)acc;
 }
 
+void char_frequency() {
+    std::string text = "banana";
+    int count = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == 'a') count += 1;
+    }
+    (void)count;
+}
+
+void product_range() {
+    int acc = 1;
+    for (int i = 1; i <= 5; ++i) acc *= i;
+    (void)acc;
+}
+
 extern "C" int clever_willow();
-extern "C" void sable_ripple();
-extern "C" void misty_summit();
+extern "C" void brisk_ripple();
+extern "C" void serene_boulder();
+extern "C" void cedar_willow();
+extern "C" void bright_compass();
 
 int main() {
     count_vowels();
     is_even();
     average_values();
     count_down();
-    sable_ripple();
-    misty_summit();
+    char_frequency();
+    product_range();
+    brisk_ripple();
+    serene_boulder();
+    cedar_willow();
+    bright_compass();
     return clever_willow();
 }
